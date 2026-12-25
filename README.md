@@ -6,8 +6,21 @@
 <!-- Dynamic Typing Subtitle -->
 <div align="center">
   <a href="https://github.com/Pranav-Varma-24-01-2003">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+fast+systems+%26+solvers+in+C%2B%2B;Designing+CPUs+%26+digital+logic+in+Verilog;Exploring+Transformers%2C+Computer+Vision+%26+RAG;Always+learning%2C+benchmarking+%26+shipping" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Optimizing+algorithms%2C+latency+%26+search+spaces;Building+fast+systems+%26+solvers+in+C%2B%2B;Designing+pipelined+CPUs+%26+digital+logic+in+Verilog;Exploring+Transformers%2C+Vision+%26+RAG+pipelines" alt="Typing SVG" />
   </a>
+</div>
+
+<br/>
+
+<!-- Quick Interactive Jump Links -->
+<div align="center">
+  <a href="#whoami"><img src="https://img.shields.io/badge/About-0f172a?style=flat-square&logo=github&logoColor=38bdf8" alt="About" /></a>
+  <a href="#optimizations"><img src="https://img.shields.io/badge/Optimizations-0f172a?style=flat-square&logo=speedtest&logoColor=f472b6" alt="Optimizations" /></a>
+  <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech%20Stack-0f172a?style=flat-square&logo=visualstudiocode&logoColor=818cf8" alt="Tech Stack" /></a>
+  <a href="#featured-projects"><img src="https://img.shields.io/badge/Projects-0f172a?style=flat-square&logo=git&logoColor=14b8a6" alt="Projects" /></a>
+  <a href="#live-analytics"><img src="https://img.shields.io/badge/Analytics-0f172a?style=flat-square&logo=chartdotjs&logoColor=fbbf24" alt="Analytics" /></a>
+  <a href="#contribution-snake"><img src="https://img.shields.io/badge/Snake-0f172a?style=flat-square&logo=githubactions&logoColor=22c55e" alt="Snake" /></a>
+  <a href="#connect"><img src="https://img.shields.io/badge/Connect-0f172a?style=flat-square&logo=gmail&logoColor=ef4444" alt="Connect" /></a>
 </div>
 
 <br/>
@@ -27,23 +40,54 @@
 
 ---
 
+<a id="whoami"></a>
 ## ```whoami```
 
 ```cpp
 class PranavVarma {
   public:
-    string focus[]   = { "Systems & Algorithms (C++)", "Computer Architecture (Verilog)", "AI / ML / RAG (Python)" };
-    string building  = "High-speed tools, simulations, and applied ML pipelines";
-    string philosophy = "Measure, stress-test, understand from first principles.";
+    string focus[]    = { "Performance & Optimizations", "Systems (C++)", "Computer Architecture (Verilog)", "AI / ML / RAG" };
+    string building   = "Fast solvers, stress-testers, pipelined hardware, and applied ML pipelines";
+    string philosophy = "Measure first, prune the search space, stress-test every edge case.";
 };
 ```
 
-- **Low-level & Algorithms:** Writing stress-testing harnesses, OS simulations, and search-based solvers in modern **C++**.
+- **Optimization-first mindset:** Turning brute-force ideas into pruned, benchmarked, edge-case-verified implementations.
+- **Low-level & Algorithms:** Writing stress-testing harnesses, OS simulations, and heuristic search solvers in modern **C++**.
 - **Digital Design:** Designing pipelined MIPS processors, Von Neumann architectures, and arithmetic modules in **Verilog**.
 - **Applied AI & ML:** Experimenting with **Transformers**, **Deep Learning Segmentation**, **RAG (NVIDIA & LlamaIndex)**, and tabular ML.
 
 ---
 
+<a id="optimizations"></a>
+## Optimizations & Engineering Lab
+
+<details open>
+  <summary><b>Click to expand / collapse my optimization areas</b></summary>
+  <br/>
+
+  | Area | What I Optimize | Applied In |
+  | :--- | :--- | :--- |
+  | **Algorithmic & Search Optimization** | Pruning huge state spaces with **IDA\*** heuristics, tighter bounds, and asymptotic complexity reduction. | [SpeedCube (IDA*)](https://github.com/Pranav-Varma-24-01-2003/SpeedCube-Efficient-Rubik-s-Cube-Solver-with-IDA) |
+  | **Correctness & Edge-Case Verification** | Automated differential **stress-testing** comparing fast optimized C++ code against brute-force oracles to catch subtle bugs fast. | [StressTester](https://github.com/Pranav-Varma-24-01-2003/StressTester) |
+  | **Hardware & Pipeline Efficiency** | Instruction **pipelining**, modular ALU/divider datapaths, and clean RTL decomposition in Verilog. | [32-Bit Pipelined MIPS CPU](https://github.com/Pranav-Varma-24-01-2003/32-Bit-Pipelined-MIPS-CPU-Implementation) |
+  | **Scheduling & OS Simulation** | Modeling multiprogramming execution flow and resource scheduling trade-offs. | [Multiprogramming OS Sim](https://github.com/Pranav-Varma-24-01-2003/Multiprogramming-Operating-System-Simulation-in-C-) |
+  | **AI / ML & RAG Pipelines** | Experimenting with model architectures, segmentation pipelines, feature engineering, and retrieval-augmented generation workflows. | [RAG w/ NVIDIA & LlamaIndex](https://github.com/Pranav-Varma-24-01-2003/https-github.com-Pranav-Varma-24-01-2003-RAG-with-NVIDIA-and-LlamaIndexssssss) |
+</details>
+
+<details>
+  <summary><b>How I approach an optimization problem</b></summary>
+  <br/>
+
+  1. **Baseline first** — write a clean, provably correct brute-force or reference solution.
+  2. **Find the bottleneck** — identify redundant work, poor asymptotics, or unpruned search branches.
+  3. **Optimize systematically** — apply better data structures, heuristics, DP/pruning, or hardware pipelining.
+  4. **Stress-test** — fuzz thousands of randomized inputs against the baseline until zero mismatches remain.
+</details>
+
+---
+
+<a id="tech-stack"></a>
 ## Interactive Tech Stack
 
 <details open>
@@ -75,6 +119,7 @@ class PranavVarma {
 
 ---
 
+<a id="featured-projects"></a>
 ## Featured Projects (Interactive Explorer)
 
 <details open>
@@ -115,6 +160,7 @@ class PranavVarma {
 
 ---
 
+<a id="live-analytics"></a>
 ## Live GitHub Analytics
 
 <div align="center">
@@ -136,6 +182,7 @@ class PranavVarma {
 
 ---
 
+<a id="contribution-snake"></a>
 ## Contribution Snake
 
 <div align="center">
@@ -148,6 +195,7 @@ class PranavVarma {
 
 ---
 
+<a id="connect"></a>
 ## Connect
 
 <div align="center">
@@ -157,6 +205,10 @@ class PranavVarma {
   <a href="mailto:pranavmvarma@gmail.com">
     <img src="https://img.shields.io/badge/Email-pranavmvarma%40gmail.com-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+</div>
+
+<div align="center">
+  <a href="#whoami"><img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F%20Back%20to%20Top-0f172a?style=flat-square&color=38bdf8" alt="Back to top" /></a>
 </div>
 
 <div align="center">
