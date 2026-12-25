@@ -36,7 +36,7 @@
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=Pranav-Varma-24-01-2003&label=PROFILE+VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/Pranav-Varma-24-01-2003?tab=repositories">
-    <img src="https://img.shields.io/badge/PUBLIC%20REPOS-16-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="Public Repos" />
+    <img src="https://img.shields.io/badge/PUBLIC%20REPOS-17-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="Public Repos" />
   </a>
   <a href="https://github.com/Pranav-Varma-24-01-2003?tab=followers">
     <img src="https://img.shields.io/github/followers/Pranav-Varma-24-01-2003?label=FOLLOWERS&style=for-the-badge&color=14b8a6&logo=github" alt="Followers" />
@@ -62,7 +62,7 @@
   | Area | What I Optimize | Applied In |
   | :--- | :--- | :--- |
   | **Search & Algorithmic Optimization** | Pruning massive state spaces with **IDA\*** heuristics, tighter bounds, and asymptotic complexity reduction. | [SpeedCube (IDA*)](https://github.com/Pranav-Varma-24-01-2003/SpeedCube-Efficient-Rubik-s-Cube-Solver-with-IDA) |
-  | **Stress-Testing & Verification** | Differential **fuzz/stress-testing** comparing fast optimized C++ code against brute-force oracles to catch edge cases. | [StressTester](https://github.com/Pranav-Varma-24-01-2003/StressTester) |
+  | **Stress-Testing & Verification** | Differential **fuzz/stress-testing** + CI latency gates (`p50`/`p95`/`p99`) comparing optimized C++ code against brute-force oracles. | [cpp-bench-diff](https://github.com/Pranav-Varma-24-01-2003/cpp-bench-diff) · [StressTester](https://github.com/Pranav-Varma-24-01-2003/StressTester) |
   | **Hardware & Pipeline Efficiency** | Instruction **pipelining**, modular ALU/divider datapaths, and clean RTL decomposition in Verilog HDL. | [32-Bit Pipelined MIPS CPU](https://github.com/Pranav-Varma-24-01-2003/32-Bit-Pipelined-MIPS-CPU-Implementation) |
   | **Scheduling & OS Simulation** | Modeling multiprogramming execution flow and resource scheduling trade-offs. | [Multiprogramming OS Sim](https://github.com/Pranav-Varma-24-01-2003/Multiprogramming-Operating-System-Simulation-in-C-) |
   | **AI / ML & RAG Pipelines** | Tuning retrieval-augmented generation, deep learning segmentation, and feature/model pipelines. | [RAG w/ NVIDIA & LlamaIndex](https://github.com/Pranav-Varma-24-01-2003/https-github.com-Pranav-Varma-24-01-2003-RAG-with-NVIDIA-and-LlamaIndexssssss) |
@@ -89,6 +89,7 @@
 
   | Project | Description | Link |
   | :--- | :--- | :---: |
+  | **[cpp-bench-diff](https://github.com/Pranav-Varma-24-01-2003/cpp-bench-diff)** *(Flagship)* | Zero-dependency differential fuzzer & latency regression gate (`p50`/`p95`/`p99`) for C++ optimizations — CLI + reusable GitHub Action with CI & unit tests. | [View Repo](https://github.com/Pranav-Varma-24-01-2003/cpp-bench-diff) |
   | **StressTester** | Automated stress-testing toolkit for validating optimized C++ solutions against brute-force oracles. | [View Repo](https://github.com/Pranav-Varma-24-01-2003/StressTester) |
   | **SpeedCube (IDA*)** | Efficient Rubik's Cube solver powered by Iterative Deepening A* (`IDA*`) heuristic search in C++. | [View Repo](https://github.com/Pranav-Varma-24-01-2003/SpeedCube-Efficient-Rubik-s-Cube-Solver-with-IDA) |
   | **Multiprogramming OS Sim** | Simulation of a multiprogramming operating system demonstrating scheduling and execution flow in C++. | [View Repo](https://github.com/Pranav-Varma-24-01-2003/Multiprogramming-Operating-System-Simulation-in-C-) |
